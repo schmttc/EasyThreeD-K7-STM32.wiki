@@ -32,7 +32,7 @@ This table shows the combinations **supported** by this firmware, supported by *
 # 4. Download the Firmware
 Identify the correct firmware for your printer using the Model Name and Mainboard Name
 
-Binaries can be downloaded from the [maater branch](https://github.com/schmttc/EasyThreeD-K7-STM32) config folder
+Binaries can be downloaded from the [master branch](https://github.com/schmttc/EasyThreeD-K7-STM32) config folder
 
 # 5. Install the Firmware
 To install the firmware:
@@ -46,7 +46,7 @@ To install the firmware:
 - Restart the printer by powering it off and on again
 
 # 6. Recover the old Firmware
-If your printer does not function correctly, then something has gone wrong. Maybe you accidently used the wrong firmware.
+If your printer does not function correctly, then something has gone wrong. Maybe you accidently used the wrong firmware, or the power was disconnected while updating.
 
 To recover your printer:
 - Copy the file ```mksLite.original``` on the SD card to ```mksLite.bin```
