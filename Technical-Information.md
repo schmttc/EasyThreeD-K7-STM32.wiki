@@ -39,8 +39,3 @@ Use the backlash tower https://www.thingiverse.com/thing:2371069
 Marlin 2, which this firmware is based on, has backlash compensation as a standard feature.
 
 Use the M425 command https://marlinfw.org/docs/gcode/M425.html
-
-# Linear Advance
-Q: Can you provide a binary with Linear Advance to help me print faster?
-<br>A: Due to the gearing in the stepper motors, acceleration cannot be increased beyond around 400mm/s2 without inducing layer shift. Linear Advance helps remove artefacts at higher accelerations and speeds, and therefore cannot help us.
-If you'd still like to try Linear Advance, it can be enabled in the Configuration_adv.h file.
